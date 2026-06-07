@@ -40,4 +40,3 @@
 - `ContactAdapter.kt` : Adaptateur pour l'affichage des contacts dans la liste.
 
 ---
-Développé avec ❤️ pour la gestion simplifiée des contacts.
